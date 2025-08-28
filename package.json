@@ -5,7 +5,7 @@
   "main": "src/index.js",
   "scripts": {
     "test": "echo \"No test specified\" && exit 0",
-    "build": "babel src --out-dir dist --ignore 'src/**/*.test.js'",
+    "build": "node init && babel src --out-dir dist --ignore 'src/**/*.test.js'",
     "prepare": "npm run build"
   },
   "keywords": [
@@ -39,14 +39,14 @@
   "homepage": "https://github.com/zaynmiraj/nim-theme",
   "license": "MIT",
   "dependencies": {
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0",
-    "react-native": "^0.66.0"
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "react-native": "^0.66.5"
   },
   "peerDependencies": {
-    "react": "^18.0.0",
-    "react-dom": "^18.0.0",
-    "react-native": "^0.66.0"
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "react-native": "^0.66.5"
   },
   "devDependencies": {
     "@babel/cli": "^7.16.0",

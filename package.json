@@ -5,7 +5,7 @@
   "main": "src/index.js",
   "scripts": {
     "test": "echo \"No test specified\" && exit 0",
-    "build": "babel src --out-dir dist --ignore 'src/**/*.test.js'",
+    "build": "node init && babel src --out-dir dist --ignore 'src/**/*.test.js'",
     "prepare": "npm run build"
   },
   "keywords": [
